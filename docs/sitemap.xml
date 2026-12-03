@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- [[EDIT: your domain]] — replace in every <loc> -->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://[[EDIT: your domain]]/</loc></url>
+  <url><loc>https://[[EDIT: your domain]]/about.html</loc></url>
+  <url><loc>https://[[EDIT: your domain]]/services.html</loc></url>
+  <url><loc>https://[[EDIT: your domain]]/menu.html</loc></url>
+  <url><loc>https://[[EDIT: your domain]]/contact.html</loc></url>
+  <url><loc>https://[[EDIT: your domain]]/privacy.html</loc></url>
+</urlset>
