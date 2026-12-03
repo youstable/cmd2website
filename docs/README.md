@@ -7,11 +7,11 @@ A demo restaurant website made with the [YouStable AI Website Builder Prompt](ht
 > GitHub Pages only serves static files, so on the demo the enquiry form doesn't send. It shows an honest notice instead. On PHP hosting, `contact.php` sends the enquiry by email.
 
 ## Design brief
-- **Palette:** cream `#FBF6EC` (background), ink `#2A1A12` (text), sindoor `#A8321C` (primary/buttons), marigold `#E8A317` (accent, on dark only), paan green `#1F4D3A` (feature sections), muted `#6B5546`.
-- **Fonts:** Rozha One for headings and Devanagari accents; Mukta for body text. Both support Hindi.
-- **Layout motif:** jaali-patterned arch frames for images; a menu card with dotted price leaders; oversized Devanagari words as section markers.
-- **Image style:** warm, close-up food and real tables, framed in arches.
-- **Tone:** warm, proud, plain-spoken.
+- **Palette:** warm paper `#F7F3EC` (background), card `#FDFBF7`, surface step `#EFE8DC`, ink `#1F1B16` (text), secondary `#5A5046`, muted `#776D61`, one accent sindoor `#A8321C` for actions only. Green/brown only for the veg/non-veg marks.
+- **Fonts:** Tiro Devanagari Hindi (regular weight) for headings and Hindi words; Mukta 400/500/600 for body text.
+- **Layout motif:** the printed menu card (dotted price leaders, veg/non-veg marks) is the signature; hairline rows, quiet surfaces, one accent.
+- **Image style:** real photos of the restaurant's own food and rooms, in plain arch or rectangle frames.
+- **Tone:** warm, proud, unhurried.
 
 ## Pages
 | File | Purpose |
